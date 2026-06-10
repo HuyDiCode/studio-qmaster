@@ -1,0 +1,84 @@
+I. Trang của endF1
+1. Viết đại đi, có chữ, có hình là được
+2. Để hình sản phẩm (gắn link endF2.n.n’)
+
+II. Trang của F2, F2.n, F2.n.n'
+1. Hiện filter con có phạm vị bé hơn filter cha 1 bậc, thuộc phạm vi của filter cha, riêng F2.n.n' làm filter cha không hiện filter con  (ex: trang F2 thì hiện filter F2.n; F2.n thì hiện F2.n.n')
+2. Hiện filter phụ (tất cả các mục trong phần detail của endF2.n.n’)
+3. Tất cả sản phẩm (endF2.n.n) thuộc filter cha, mỗi sản phẩm bao gồm:
+3.1 1 ảnh sản phẩm
+3.2 tên sản phẩm
+3.3 model
+3.4 nút báo giá (Button “request price now”) để lưu sản phẩm vào trang danh sách sản phẩm cần tư vấn, báo giá
+3.5 nút lưu sản phẩm vào trang compare
+4. Hiện số tổng sản phẩm trang đó
+5. Nút bấm sang trang compare
+
+III.Trang thông tin của sản phẩm (trang đích cuối của mỗi sản phẩm (endF2.n.n'))
+1. Tên sản phẩm
+2. Model
+3. Nút liên hệ tư vấn (Button “request price now”)
+4. Hình ảnh sản phẩm (nhiều ảnh)
+5. Phần mô tả (description)
+6. Điểm nổi bật (Highlight)
+7. Chi tiết (detail)
+8. Tải xuống (Download)
+9. Phụ kiện (accessories)
+10. Phụ tùng thay thế
+11 Sản phẩm liên quan (cùng loại sản phẩm thì đưa vào)
+
+IV. Trang compare
+1. hình ảnh sản phẩm
+2. toàn bộ thông tin trong phần "detail" của sản phẩm
+3. mục nào trong detail của sản phẩm này có thì hiện, sản phẩm không có thông tin về mục đó thì để trống
+*Điều kiện
+số lượng: max 4
+phạm vi: F2
+
+V. Trang danh sách sản phẩm cần tư vấn, báo giá
+1. Tên các sản phẩm (tự động điền)
+2. các Model (tự động điền)
+3. Họ và tên (bắt buộc)
+4. Email (bắt buộc)
+5. Sdt (bắt buộc)
+6. Loại mô hình kinh doanh (ko bắt buộc)
+7. Tên công ty (ko bắt buộc)
+8. Mô tả (ko bắt buộc)
+
+VI. Trang đăng kí tư vấn báo giá chưa xác định sản phẩm
+1. Họ và tên (bắt buộc)
+2. Email (bắt buộc)
+3. Sdt (bắt buộc)
+4. Loại mô hình kinh doanh (ko bắt buộc)
+5. Tên công ty (ko bắt buộc)
+6. Mô tả (ko bắt buộc)
+7. Địa chỉ của công ty (149C Trương Định, phường Nhiêu Lộc, tp HCM)
+8. sdt (0931613788)
+9. Email (nguyenhainam17052004@gmail.com)
+10. bản đồ địa chỉ công ty (149C Trương Định, phường Nhiêu Lộc, tp HCM)
+
+VII. Trang chủ
+1. Thanh menu
+1.1 Sản phẩm => bấm xổ xuống F, rồi xổ F1, F2, F2 xổ ra F2.n, F2.n xổ ra F2.n.n'
+1.2 Dịch vụ => bấm ra trang dịch vụ
+1.3 Dự án => bấm ra trang dự án
+1.4 Về công ty => bấm ra trang về công ty
+1.5 Liên hệ => bấm ra trang đăng kí tư vấn báo giá chưa xác định sản phẩm
+2. Phần nội dung
+Viết đại đi, có chữ, có hình là được, thêm các hình sản phẩm (chuyển động lướt qua lướt lại, đính link vào hình sản phẩm đó để dẫn đến trang endF2.n.n’)
+3. Footer
+3.1 Địa chỉ (149C Trương Định, phường Nhiêu Lộc, tp HCM)
+3.2 sdt (0931613788)
+3.3 Email (nguyenhainam17052004@gmail.com)
+3.4 icon web social
+3.5 icon map (dẫn ra link gg map của địa chỉ 149C Trương Định, phường Nhiêu Lộc, tp HCM)
+
+
+IX. Dịch vụ
+Viết đại đi, có chữ, có hình là được
+
+X. Dự án
+Viết đại đi, có chữ, có hình là được
+
+XI. Về công ty
+Viết đại đi, có chữ, có hình là được

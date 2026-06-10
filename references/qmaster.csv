@@ -1,0 +1,34 @@
+STT,Hạng mục / Trang / Module,Chi tiết Section & Tính năng,Thời gian (Giờ),Thành tiền (VNĐ)
+I,MODULE CLIENT (Giao diện người dùng),,48,2.400.000 đ
+1,Trang Chủ & Điều hướng tổng thể,,8,400.000 đ
+,- Section 1: Header & Mega Menu,"Thanh menu điều hướng đa cấp (Danh mục chính -> Danh mục con -> Nhóm sản phẩm cấp cuối). Link Dịch vụ, Dự án, Giới thiệu.",3.5,
+,- Section 2: Hero Banner Slider,"Khối ảnh banner chuyển động lướt qua lại, nhúng link dẫn thẳng đến trang đích sản phẩm tương ứng.",1.5,
+,- Section 3: Nội dung giới thiệu,Khối chữ và hình ảnh đại diện cơ bản (Dữ liệu tĩnh).,1.5,
+,- Section 4: Footer,"Thông tin liên hệ, hotline, email, mạng xã hội và nhúng bản đồ Google Maps.",1.5,
+2,Trang Danh mục cấp 1 (Ngành hàng chính),,3,150.000 đ
+,- Section 1: Banner & Tiêu đề,Khối hiển thị tên ngành hàng lớn kèm mô tả tổng quan.,1,
+,- Section 2: Khối lưới danh mục con,"Hiển thị danh sách các hình ảnh và chữ đại diện cho các nhóm danh mục con bên trong, nhúng link chuyển trang nhanh.",2,
+3,Trang Giao diện Lọc sản phẩm (Cấp 2 & Cấp cuối),,11,550.000 đ
+,- Section 1: Bộ lọc phân cấp (Sidebar),Logic hiển thị bộ lọc con tương ứng với danh mục cha hiện tại. Cấp cuối cùng tự động ẩn bộ lọc danh mục con.,3.5,
+,- Section 2: Bộ lọc thuộc tính phụ,Bộ lọc nhanh dựa theo các thông số kỹ thuật (phần Detail) của sản phẩm.,2.5,
+,- Section 3: Danh sách sản phẩm & Tổng số lượng,"Hiện số lượng kết quả. Grid sản phẩm, mỗi thẻ sản phẩm gồm: Ảnh, Tên, Model, Nút Thêm vào danh sách báo giá, Nút Thêm vào so sánh.",4,
+,- Section 4: Quick Navigation,Thanh công cụ chuyển nhanh hướng sang trang So sánh sản phẩm.,1,
+4,Trang Chi tiết Sản phẩm (Trang đích),,9,450.000 đ
+,- Section 1: Tổng quan sản phẩm (Overview),"Tên sản phẩm, Model, Slider bộ sưu tập nhiều ảnh, Nút Yêu cầu báo giá nhanh (""Request price now"").",3,
+,- Section 2: Khối nội dung kỹ thuật,"Hiển thị thông tin chia theo khối: Mô tả, Điểm nổi bật (Highlight), Thông số chi tiết (Detail).",2.5,
+,- Section 3: Tài liệu & Phụ tùng,"Khu vực tải xuống tài liệu (Download), danh sách phụ kiện và phụ tùng thay thế.",1.5,
+,- Section 4: Sản phẩm liên quan,Tự động hiển thị các sản phẩm có cùng nhóm danh mục ở dưới cùng.,2,
+5,Trang So sánh Sản phẩm (Compare),,7,350.000 đ
+,- Section 1: Grid Header,Hiển thị ảnh và tên của tối đa 4 sản phẩm nằm song song nhau để đối chiếu.,2,
+,- Section 2: Ma trận thông số,"Tự động map và so sánh toàn bộ thông tin thuộc mục ""Detail"". Thuộc tính nào sản phẩm không có thì tự động để trống.",5,
+6,Hệ thống Biểu mẫu & Nhận yêu cầu tư vấn,,6,300.000 đ
+,- Section 1: Form Yêu cầu báo giá theo list,"Tự động điền Tên + Model từ các sản phẩm người dùng đã chọn. Form nhập thông tin khách hàng (Họ tên, SĐT, Email là bắt buộc).",3.5,
+,- Section 2: Form Đăng ký tư vấn chung,Form liên hệ khi chưa chọn sản phẩm + Khối hiển thị thông tin địa chỉ công ty và bản đồ.,2.5,
+7,"Các trang nội dung tĩnh (Dịch vụ, Dự án, Về công ty)",,4,200.000 đ
+,- Layout Template,Thiết kế 1 layout chuẩn chung (Text + Image layout) xen kẽ để làm demo nội dung cho cả 3 trang.,4,
+II,MODULE CMS (Hệ thống quản trị tối giản phục vụ Demo),,22,1.100.000 đ
+1,Quản lý Cấu trúc Danh mục,Giao diện CRUD (Thêm/Sửa/Xóa) cơ bản để thiết lập cây danh mục sản phẩm từ cấp lớn đến cấp nhỏ nhất nhằm chạy demo menu và bộ lọc.,5,250.000 đ
+2,Quản lý Sản phẩm cơ bản,"Form nhập liệu thông tin sản phẩm cơ bản phục vụ hiển thị: Up ảnh, nhập Model, Mô tả, thông số kỹ thuật (Detail) để map dữ liệu qua trang So sánh và Lọc.",9,450.000 đ
+3,Quản lý Yêu cầu Báo giá & Liên hệ,"Trang danh bạ đơn giản lưu trữ và hiển thị danh sách thông tin khách hàng gửi về từ các Form (Họ tên, SĐT, Email, Danh sách sản phẩm muốn báo giá).",4,200.000 đ
+4,Cấu hình thông tin tĩnh,"Form nhập nhanh để thay đổi thông tin cơ bản ở Footer (Địa chỉ, SĐT, Email, Link map) và ảnh slider trang chủ.",4,200.000 đ
+,TỔNG,,70,3.500.000 đ 
