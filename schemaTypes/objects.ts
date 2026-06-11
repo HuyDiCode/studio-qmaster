@@ -164,6 +164,52 @@ export const contentSection = defineType({
   },
 })
 
+export const projectService = defineType({
+  name: 'projectService',
+  title: 'Project service',
+  type: 'object',
+  fields: [
+    defineField({
+      name: 'title',
+      title: 'Title',
+      type: 'string',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'description',
+      title: 'Description',
+      type: 'text',
+      rows: 3,
+    }),
+  ],
+  preview: {
+    select: {title: 'title', subtitle: 'description'},
+  },
+})
+
+export const projectReference = defineType({
+  name: 'projectReference',
+  title: 'Project reference',
+  type: 'object',
+  fields: [
+    defineField({
+      name: 'title',
+      title: 'Title',
+      type: 'string',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'description',
+      title: 'Description',
+      type: 'text',
+      rows: 3,
+    }),
+  ],
+  preview: {
+    select: {title: 'title', subtitle: 'description'},
+  },
+})
+
 export const technicalDetail = defineType({
   name: 'technicalDetail',
   title: 'Technical detail',
