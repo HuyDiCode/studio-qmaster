@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "category-upright-chillers",
+    "_type": "category",
+    "title": "Upright Chillers",
+    "slug": {"_type": "slug", "current": "upright-chillers"},
+    "level": "type",
+    "order": 0
+  },
+  {
+    "_id": "category-upright-freezers",
+    "_type": "category",
+    "title": "Upright Freezers",
+    "slug": {"_type": "slug", "current": "upright-freezers"},
+    "level": "type",
+    "order": 1
+  },
+  {
+    "_id": "category-underbench-cabinets",
+    "_type": "category",
+    "title": "Underbench Cabinets",
+    "slug": {"_type": "slug", "current": "underbench-cabinets"},
+    "level": "type",
+    "order": 2
+  },
+  {
+    "_id": "category-display-showcases",
+    "_type": "category",
+    "title": "Display Showcases",
+    "slug": {"_type": "slug", "current": "display-showcases"},
+    "level": "type",
+    "order": 3
+  },
+  {
+    "_id": "category-ice-machines",
+    "_type": "category",
+    "title": "Ice Machines",
+    "slug": {"_type": "slug", "current": "ice-machines"},
+    "level": "type",
+    "order": 4
+  },
+  {
+    "_id": "category-cold-storage",
+    "_type": "category",
+    "title": "Cold Storage",
+    "slug": {"_type": "slug", "current": "cold-storage"},
+    "level": "type",
+    "order": 5
+  }
+]
