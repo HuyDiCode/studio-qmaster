@@ -1,0 +1,326 @@
+[
+  {
+    "_id": "product-kr-7001-chiller",
+    "_type": "product",
+    "model": "KR-7001 Chiller",
+    "slug": {
+      "_type": "slug",
+      "current": "kr-7001-chiller"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-upright-chillers"
+    },
+    "tempRange": "+1°C to +8°C",
+    "dimensions": "740 x 830 x 2000 mm",
+    "capacity": "650 Liters",
+    "refrigerant": "R290 Eco-Friendly",
+    "power": "230V / 50Hz / 350W",
+    "inStock": true,
+    "isPremium": true,
+    "imageType": "upright-chiller",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Heavy-duty commercial chiller built for busy restaurant kitchens. High-grade 304 stainless steel interior and exterior.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Single Door Upright Gastronorm Chiller"
+  },
+  {
+    "_id": "product-kr-1400-dual-chiller",
+    "_type": "product",
+    "model": "KR-1400 Dual Chiller",
+    "slug": {
+      "_type": "slug",
+      "current": "kr-1400-dual-chiller"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-upright-chillers"
+    },
+    "tempRange": "+1°C to +8°C",
+    "dimensions": "1400 x 830 x 2000 mm",
+    "capacity": "1300 Liters",
+    "refrigerant": "R290 Eco-Friendly",
+    "power": "230V / 50Hz / 550W",
+    "inStock": true,
+    "isPremium": true,
+    "imageType": "upright-chiller",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Large capacity dual-door chiller featuring self-closing doors, fan-forced cooling, and heavy-duty lockable castors.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Double Door Upright Chiller"
+  },
+  {
+    "_id": "product-kf-7002-freezer",
+    "_type": "product",
+    "model": "KF-7002 Freezer",
+    "slug": {
+      "_type": "slug",
+      "current": "kf-7002-freezer"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-upright-freezers"
+    },
+    "tempRange": "-18°C to -22°C",
+    "dimensions": "740 x 830 x 2000 mm",
+    "capacity": "650 Liters",
+    "refrigerant": "R290 Eco-Friendly",
+    "power": "230V / 50Hz / 680W",
+    "inStock": true,
+    "isPremium": false,
+    "imageType": "upright-freezer",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Reliable deep-freeze storage with auto-defrost and digital temperature controller for optimal food safety.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Single Door Upright Gastronorm Freezer"
+  },
+  {
+    "_id": "product-uc-240-underbench",
+    "_type": "product",
+    "model": "UC-240 Underbench",
+    "slug": {
+      "_type": "slug",
+      "current": "uc-240-underbench"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-underbench-cabinets"
+    },
+    "tempRange": "+2°C to +8°C",
+    "dimensions": "1200 x 600 x 850 mm",
+    "capacity": "240 Liters",
+    "refrigerant": "R600a",
+    "power": "230V / 50Hz / 280W",
+    "inStock": true,
+    "isPremium": false,
+    "imageType": "underbench",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Space-saving under-counter chiller with flat stainless steel worktop. Ideal for prep stations and bars.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Two Door Underbench Commercial Chiller"
+  },
+  {
+    "_id": "product-uf-240-underbench",
+    "_type": "product",
+    "model": "UF-240 Underbench",
+    "slug": {
+      "_type": "slug",
+      "current": "uf-240-underbench"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-underbench-cabinets"
+    },
+    "tempRange": "-15°C to -20°C",
+    "dimensions": "1200 x 600 x 850 mm",
+    "capacity": "240 Liters",
+    "refrigerant": "R290 Eco-Friendly",
+    "power": "230V / 50Hz / 450W",
+    "inStock": false,
+    "isPremium": false,
+    "imageType": "underbench",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Compact commercial freezer designed to fit under standard work counters with front-breathing ventilation.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Two Door Underbench Commercial Freezer"
+  },
+  {
+    "_id": "product-cs-120-showcase",
+    "_type": "product",
+    "model": "CS-120 Showcase",
+    "slug": {
+      "_type": "slug",
+      "current": "cs-120-showcase"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-display-showcases"
+    },
+    "tempRange": "+2°C to +10°C",
+    "dimensions": "1200 x 700 x 1200 mm",
+    "capacity": "350 Liters",
+    "refrigerant": "R134a",
+    "power": "230V / 50Hz / 420W",
+    "inStock": true,
+    "isPremium": true,
+    "imageType": "showcase",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Elegant curved double-glazed glass display with warm LED illumination to maximize your bakery retail sales.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Premium Heated/Chilled Cake Showcase"
+  },
+  {
+    "_id": "product-bc-130-backbar",
+    "_type": "product",
+    "model": "BC-130 Backbar",
+    "slug": {
+      "_type": "slug",
+      "current": "bc-130-backbar"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-display-showcases"
+    },
+    "tempRange": "0°C to +10°C",
+    "dimensions": "500 x 520 x 850 mm",
+    "capacity": "130 Liters",
+    "refrigerant": "R600a",
+    "power": "230V / 50Hz / 180W",
+    "inStock": true,
+    "isPremium": false,
+    "imageType": "showcase",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Glass door back-bar beverage display cooler with digital temperature management and internal fan distribution.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Single Door Under-counter Glass Chiller"
+  },
+  {
+    "_id": "product-im-80-ice-maker",
+    "_type": "product",
+    "model": "IM-80 Ice Maker",
+    "slug": {
+      "_type": "slug",
+      "current": "im-80-ice-maker"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-ice-machines"
+    },
+    "tempRange": "N/A (Ice Production)",
+    "dimensions": "660 x 690 x 920 mm",
+    "capacity": "80 kg / 24 hrs (40kg Bin)",
+    "refrigerant": "R290 Eco-Friendly",
+    "power": "230V / 50Hz / 620W",
+    "inStock": true,
+    "isPremium": false,
+    "imageType": "ice-machine",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Produces crystal-clear gourmet bullet ice cubes. Perfect for bars, hotels, and healthcare institutions.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Self-Contained Commercial Ice Machine"
+  },
+  {
+    "_id": "product-cr-3000-coldroom",
+    "_type": "product",
+    "model": "CR-3000 Coldroom",
+    "slug": {
+      "_type": "slug",
+      "current": "cr-3000-coldroom"
+    },
+    "category": {
+      "_type": "reference",
+      "_ref": "category-cold-storage"
+    },
+    "tempRange": "-2°C to +5°C",
+    "dimensions": "2000 x 2000 x 2200 mm",
+    "capacity": "8,000 Liters (Customizable)",
+    "refrigerant": "R449A / Split System",
+    "power": "400V / 3Phase / 1500W",
+    "inStock": false,
+    "isPremium": true,
+    "imageType": "coldroom",
+    "description": [
+      {
+        "_type": "block",
+        "style": "normal",
+        "markDefs": [],
+        "children": [
+          {
+            "_type": "span",
+            "text": "Heavy-duty modular panel cold room with monoblock or remote refrigeration unit, complete with sliding door.",
+            "marks": []
+          }
+        ]
+      }
+    ],
+    "title": "Modular Walk-In Cold Room System"
+  }
+]
